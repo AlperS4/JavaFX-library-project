@@ -1,0 +1,54 @@
+.root {
+    -fx-background-color: #621727;
+    -fx-padding: 0;
+}
+
+.main-container {
+    -fx-background-color: #e7e7e7;
+    -fx-background-radius: 15px;
+    -fx-padding: 30px;
+    -fx-background-insets: 20px;
+}
+
+.header {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-alignment: center;
+    -fx-max-width: infinity;
+    -fx-padding: 0 0 20 0;
+}
+
+.label {
+    -fx-text-fill: #000000;
+    -fx-padding: 0 0 0 10;
+}
+
+.menu-bar {
+    -fx-background-color: #aaaaaa;
+}
+
+.button {
+    -fx-background-color: #727126;
+    -fx-text-fill: white;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 8px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #8b8a2f;
+}
+
+.table-view {
+    -fx-background-radius: 5px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #cccccc;
+}
+
+.text-field, .text-area, .combo-box {
+    -fx-background-radius: 5px;
+}

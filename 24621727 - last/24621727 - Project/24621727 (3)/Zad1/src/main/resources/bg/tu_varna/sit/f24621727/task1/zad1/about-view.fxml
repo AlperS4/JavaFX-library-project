@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="bg.tu_varna.sit.f24621727.task1.zad1.controller.AboutController"
+      prefHeight="250.0" prefWidth="400.0" stylesheets="@css/style.css">
+
+    <VBox styleClass="main-container" spacing="15">
+    <Label text="Относно приложението" styleClass="header"/>
+    <VBox spacing="5">
+        <Label text="Име: Алпер Алиев" />
+        <Label text="Фак. номер: 24621727" />
+        <Label text="Специалност: Софтуерно инженерство" />
+    </VBox>
+    <Button text="Затвори" onAction="#handleClose"/>
+    </VBox>
+</VBox>

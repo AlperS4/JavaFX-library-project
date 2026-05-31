@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="bg.tu_varna.sit.f24621727.task1.zad1.controller.BookController"
+            prefHeight="600.0" prefWidth="800.0" stylesheets="@css/style.css">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <menus>
+                    <Menu text="Файл">
+                        <items>
+                            <MenuItem text="Нов" onAction="#handleNewBook"/>
+                            <MenuItem text="Изход" onAction="#handleExit"/>
+                        </items>
+                    </Menu>
+                    <Menu text="Инструменти">
+                        <items>
+                            <MenuItem text="Редактиране" onAction="#handleEditBook"/>
+                            <MenuItem text="Изтриване" onAction="#handleDeleteBook"/>
+                        </items>
+                    </Menu>
+                    <Menu text="Помощ">
+                        <items>
+                            <MenuItem text="Относно" onAction="#handleAbout"/>
+                        </items>
+                    </Menu>
+                </menus>
+            </MenuBar>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox styleClass="main-container" spacing="15" VBox.vgrow="ALWAYS">
+            <Label text="Управление на книги" styleClass="header"/>
+
+            <TableView fx:id="tableView" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="titleCol" text="Заглавие"/>
+                    <TableColumn fx:id="authorCol" text="Автор"/>
+                    <TableColumn fx:id="genreCol" text="Жанр"/>
+                    <TableColumn fx:id="descCol" text="Описание"/>
+                    <TableColumn fx:id="coverCol" text="Корица"/>
+                    <TableColumn fx:id="availableCol" text="Налична"/>
+                </columns>
+
+                <contextMenu>
+                    <ContextMenu>
+                        <items>
+                            <MenuItem text="Нов" onAction="#handleNewBook"/>
+                            <MenuItem text="Редактиране" onAction="#handleEditBook"/>
+                            <MenuItem text="Изтриване" onAction="#handleDeleteBook"/>
+                        </items>
+                    </ContextMenu>
+                </contextMenu>
+
+                <columnResizePolicy>
+                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                </columnResizePolicy>
+            </TableView>
+
+            <HBox alignment="CENTER_LEFT">
+                <Label fx:id="summaryLabel" text="Резюме:  " style="-fx-font-weight: bold;"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="bg.tu_varna.sit.f24621727.task1.zad1.controller.FormController"
+      prefWidth="400.0" stylesheets="@css/style.css">
+
+    <VBox styleClass="main-container" spacing="15">
+    <Label text="Редактиране на книга" styleClass="header"/>
+
+    <HBox spacing="10">
+        <Label text="Заглавие: "/>
+        <TextField fx:id="titleField"/>
+    </HBox>
+
+    <HBox spacing="28">
+        <Label text="Автор:"/>
+        <TextField fx:id="authorField"/>
+    </HBox>
+
+    <VBox spacing="5">
+        <Label text="Описание: "/>
+        <TextArea fx:id="descriptionArea"/>
+    </VBox>
+
+    <HBox spacing="10">
+        <Label text="Жанр:"/>
+        <ComboBox fx:id="genreBox"/>
+    </HBox>
+
+    <HBox spacing="15">
+        <Label text="Корица:"/>
+        <RadioButton fx:id="hardCover" text="Твърда">
+            <toggleGroup>
+                <ToggleGroup fx:id="coverGroup"/>
+            </toggleGroup>
+        </RadioButton>
+        <RadioButton fx:id="softCover" text="Мека" toggleGroup="$coverGroup"/>
+    </HBox>
+
+    <CheckBox fx:id="availableCheck" text="Налична"/>
+
+    <HBox spacing="10">
+        <Button text="Запази" onAction="#handleSave"/>
+        <Button text="Отказ" onAction="#close"/>
+    </HBox>
+    </VBox>
+</VBox>
